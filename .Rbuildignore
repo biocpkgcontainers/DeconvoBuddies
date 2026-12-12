@@ -13,3 +13,4 @@
 ^LICENSE.md$
 ^\.positai$
 ^\.claude$
+^_pkgdown\.yml$
