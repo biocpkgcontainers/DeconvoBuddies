@@ -1,6 +1,6 @@
 Package: DeconvoBuddies
 Title: Helper Functions for LIBD Deconvolution
-Version: 1.7.1
+Version: 1.7.2
 Date: 2026-12-12
 Authors@R: 
     c(
@@ -23,6 +23,7 @@ Imports:
     AnnotationHub,
     BiocFileCache,
     BiocParallel,
+    cli (>= 3.6.0),
     DelayedMatrixStats,
     dplyr,
     ExperimentHub,
@@ -35,6 +36,7 @@ Imports:
     purrr,
     rafalib,
     reshape2,
+    rlang (>= 1.0.0),
     S4Vectors,
     scran,
     SingleCellExperiment,

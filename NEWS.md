@@ -1,3 +1,12 @@
+# DeconvoBuddies 1.7.2
+
+SIGNIFICANT USER-VISIBLE CHANGES
+
+* `DeconvoBuddies` now uses `cli` and `rlang` for its error, warning, and other
+messages, following the tidyverse style, as done in `biocthis` for
+<https://github.com/lcolladotor/biocthis/issues/47>. The warning of
+`get_mean_ratio()` about cell types with fewer than 10 cells now lists them.
+
 # DeconvoBuddies 1.7.1
 
 MINOR IMPROVEMENTS

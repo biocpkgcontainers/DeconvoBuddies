@@ -99,7 +99,7 @@ findMarkers_1vAll <- function(sce,
     pd <- as.data.frame(SummarizedExperiment::colData(sce))
     # message("donor" %in% colnames(pd))
 
-    if (verbose) message("Running 1vALL Testing for ", direction, "-regulated genes")
+    if (verbose) cli::cli_inform(c("i" = "Running 1vALL testing for {direction}-regulated genes."))
 
     if (!is.null(mod)) {
         mod <- with(pd, stats::model.matrix(as.formula(mod)))
@@ -109,7 +109,7 @@ findMarkers_1vAll <- function(sce,
     markers.t.1vAll <- BiocParallel::bplapply(
         cell_types,
         function(x, sce, assay_name, mod, direction, verbose, raw_logFC) {
-            if (verbose) message(Sys.time(), " - Find markers for: ", x)
+            if (verbose) cli::cli_inform(c("i" = "{format(Sys.time())} - Find markers for: {x}"))
 
             sce$contrast <- ifelse(sce[[cellType_col]] == x, 1, 0)
 
@@ -145,7 +145,7 @@ findMarkers_1vAll <- function(sce,
         raw_logFC = raw_logFC
     )
 
-    if (verbose) message(Sys.time(), " - Building Table")
+    if (verbose) cli::cli_inform(c("i" = "{format(Sys.time())} - Building table"))
     markers.t.1vAll.table <- do.call("rbind", markers.t.1vAll) |>
         as.data.frame() |>
         tibble::rownames_to_column("gene") |>
@@ -164,6 +164,6 @@ findMarkers_1vAll <- function(sce,
             mutate(feature_marker = paste0(stringr::str_pad(rank_marker, 4, "left"), ": ", Symbol))
     }
 
-    if (verbose) message("** Done! **\n")
+    if (verbose) cli::cli_inform(c("v" = "Done!"))
     return(markers.t.1vAll.table)
 }
