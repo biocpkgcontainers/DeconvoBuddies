@@ -23,12 +23,14 @@ knitr::opts_chunk$set(
 [![Codecov test
 coverage](https://codecov.io/gh/LieberInstitute/DeconvoBuddies/branch/devel/graph/badge.svg)](https://codecov.io/gh/LieberInstitute/DeconvoBuddies?branch=devel)
 [![check-bioc](https://github.com/LieberInstitute/DeconvoBuddies/actions/workflows/check-bioc.yml/badge.svg)](https://github.com/LieberInstitute/DeconvoBuddies/actions/workflows/check-bioc.yml)
+[![r-universe](https://github.com/LieberInstitute/DeconvoBuddies/actions/workflows/r-universe.yml/badge.svg)](https://github.com/LieberInstitute/DeconvoBuddies/actions/workflows/r-universe.yml)
 [![Lifecycle:
 stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![Bioc release
 status](http://www.bioconductor.org/shields/build/release/bioc/DeconvoBuddies.svg)](https://bioconductor.org/checkResults/release/bioc-LATEST/DeconvoBuddies)
 [![Bioc devel
 status](http://www.bioconductor.org/shields/build/devel/bioc/DeconvoBuddies.svg)](https://bioconductor.org/checkResults/devel/bioc-LATEST/DeconvoBuddies)
+[![R-universe checks](https://bioc.r-universe.dev/DeconvoBuddies/badges/checks)](https://bioc.r-universe.dev/DeconvoBuddies)
 [![Bioc downloads
 rank](https://bioconductor.org/shields/downloads/release/DeconvoBuddies.svg)](http://bioconductor.org/packages/stats/bioc/DeconvoBuddies/)
 [![Bioc
